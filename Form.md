@@ -1,6 +1,13 @@
 ## Description
 > This class is responsable to generate html form
 
+> **Current Version:** _1.0.0_
+
+> | Suports             | Description                      | Version implemented  | Documentation Link |
+> |---------------------|----------------------------------|----------------------|--------------------|
+> | Multiple Fields     |                                  | 1.0.0                | Somelink           |
+> | Custom Style Fields |                                  | 1.0.0                | Somelink           |
+> | Ajax Method         |                                  | not-implemented      | Somelink           |
 
 ## Usage
 ```php
