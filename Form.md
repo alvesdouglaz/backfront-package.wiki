@@ -1,3 +1,0 @@
-* Usage
-* Parameters
-* Methods
