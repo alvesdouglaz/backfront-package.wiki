@@ -11,21 +11,24 @@ $form = new Form($form_id, $form_fields);
 
 ```
 
-### Parameters
+## Parameters
 **$form_id** _(string) required_ 
 
 >Unique id name of the html form.
 
-***Example:***
+_Example:_
 
 ```php
 $form = new Form('my_form');
 ```
 
-***Output:***
+_Output:_
 
 ```html
-<form id="{form_id}" name="{form_id}">
+<form id="my_form" name="my_form">
 ...
 </form>
 ```
+______
+
+**$form_fields**
