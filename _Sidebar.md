@@ -1,3 +1,3 @@
 **[[Form]]**
-* [[Usage]]
+* [Usage]([[Form#usage]])
 * [[Parameters]]
